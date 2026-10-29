@@ -1,0 +1,1 @@
+[Edge Profile Manager](https://github.com/brasselit/EdgeProfileManager) · [Releases](https://github.com/brasselit/EdgeProfileManager/releases) · [Issues](https://github.com/brasselit/EdgeProfileManager/issues) · [Discussions](https://github.com/brasselit/EdgeProfileManager/discussions)
